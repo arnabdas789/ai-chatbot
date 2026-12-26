@@ -1,11 +1,7 @@
-# AI Chatbot
+# ai-chatbot
 
-An interactive chatbot demo with a clean conversation interface.
+🚀 **Live Demo:** https://arnabdas789.github.io/ai-chatbot/
 
-**Developer:** Arnab Das
+![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/ai-chatbot/)
 
-## Run locally
-Open `index.html` in your browser.
-
-## Live Demo
-https://arnabdas789.github.io/ai-chatbot/
+ai-chatbot built with HTML, CSS and JavaScript by Arnab Das.
